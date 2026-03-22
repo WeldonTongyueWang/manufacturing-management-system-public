@@ -1,0 +1,5 @@
+{
+  "name": "Manufacturing Management System",
+  "description": "A lightweight decision-support tool for production planning, BOM feasibility checks, and automated operations briefing using Gemini.",
+  "requestFramePermissions": []
+}

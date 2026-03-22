@@ -1,0 +1,39 @@
+name_type,canonical_name,defined_in,related_to,why_important
+sheet_entity,items_master,Backend_AppsScript.gs,services/sheetsSchema.ts|services/sheetsApi.ts,raw component master source of truth
+sheet_entity,products_master,Backend_AppsScript.gs,services/sheetsSchema.ts|services/sheetsApi.ts,finished product master source of truth
+sheet_entity,recipes,Backend_AppsScript.gs,services/sheetsSchema.ts|services/sheetsApi.ts|App.tsx,BOM lines used by planning and costing flows
+sheet_entity,inventory_ledger,Backend_AppsScript.gs,services/sheetsSchema.ts|services/ledgerWriteContract.ts|services/ledgerStock.ts,canonical stock movement ledger
+sheet_entity,raw_component_lot,Backend_AppsScript.gs,App.tsx|types.ts|components/inventory/ComponentReception.tsx,QC lot registry and raw-price fallback source
+sheet_entity,batches_master,Backend_AppsScript.gs,services/sheetsSchema.ts|services/sheetsApi.ts|App.tsx,batch lifecycle master table
+sheet_entity,batch_events_ledger,Backend_AppsScript.gs,services/sheetsApi.ts|components/BatchProductionRecordView.tsx,batch stage timeline/event log
+sheet_entity,batch_costing_ledger,Backend_AppsScript.gs,server.js|App.tsx|services/sheetsSchema.ts,overhead cost postings used in BPR summary
+sheet_entity,items_category_master,Backend_AppsScript.gs,services/sheetsApi.ts|components/master/RawComponentsView.tsx,master category taxonomy for components
+sheet_entity,planning_reports,Backend_AppsScript.gs,services/sheetsApi.ts|components/planning/CostingTool.tsx|components/planning/BudgetingTool.tsx,saved planning/costing reports
+sheet_entity,documents,Backend_AppsScript.gs,services/sheetsApi.ts|components/inventory/ComponentDispatch.tsx,document metadata (dispatch manifests etc.)
+sheet_entity_optional,batch_material_usage,Backend_AppsScript.gs,server.js,configured entity with low current frontend usage
+sheet_entity_optional,equipment_master,Backend_AppsScript.gs,server.js,configured entity with low current frontend usage
+sheet_entity_optional,bpr_snapshots,Backend_AppsScript.gs,server.js,configured entity with low current frontend usage
+sheet_entity_optional,system_audit_log,Backend_AppsScript.gs,server.js,configured entity with low current frontend usage
+schema_rule,inventory_ledger write keys,services/sheetsSchema.ts,services/ledgerWriteContract.ts|Backend_AppsScript.gs,write payloads are sanitized to canonical keys
+schema_rule,batch_id required on batches writes,Backend_AppsScript.gs,server.js|services/sheetsApi.ts,batch writes rejected when batch_id missing or route mismatch
+schema_rule,batch_id alias -> batchNumber,services/sheetsSchema.ts,docs/HEADER_POLICY.md,prevents collision between record id and batch reference
+schema_rule,RAW_LOT_KEYS,App.tsx,types.ts|services/sheetAdapter.ts,raw lot normalization contract used by frontend state
+schema_const,INVENTORY_LEDGER_WRITE_KEYS,services/sheetsSchema.ts,services/ledgerWriteContract.ts|services/sheetsApi.ts,authoritative allowed key set for inventory ledger write payloads
+id_type,batch_id,services/sheetsSchema.ts,Backend_AppsScript.gs|server.js|services/sheetsApi.ts,canonical batch primary identifier for writes and route matching
+id_type,batchNumber,services/sheetsSchema.ts,services/ledgerStock.ts|App.tsx|docs/backend_header_summary.csv,inventory ledger batch reference distinct from record id
+api_route,/api/sync/base,server.js,App.tsx|services/sheetsApi.ts,base sync endpoint used by app boot
+api_route,/api/sync/bootstrap,server.js,App.tsx|services/sheetsApi.ts,single-call bootstrap sync used by app startup flow
+api_route,/api/sync/bom,server.js,App.tsx|services/sheetsApi.ts,recipes/BOM sync endpoint
+api_route,/api/sync/transactions,server.js,App.tsx|services/sheetsApi.ts,transactions + raw lots + batch costs sync endpoint
+proxy_route,/api/sheets,server.js,services/sheetsApi.ts,gateway proxy to Apps Script with role checks
+proxy_route,/api/ai/generate,server.js,services/geminiService.ts,Gemini model proxy endpoint
+proxy_entity,master_id_rename,Backend_AppsScript.gs,server.js|services/sheetsApi.ts,transactional cross-sheet ID rename endpoint
+frontend_rule,ENTITY_RULES,server.js,config/accessPolicyLoader.js,tab+scope authorization mapping for sheet entities
+planning_fn,runPlanningEngine,services/logic.ts,components/planning/*.tsx,core material feasibility and cost engine
+planning_fn,generateReorderSuggestions,services/logic.ts,components/ReorderView.tsx|components/planning/AlertLinesTool.tsx,procurement suggestion logic
+batch_fn,deriveBatchStatus,services/batchBusinessLogic.ts,components/BatchProductionRecordView.tsx,resolves effective batch status from events
+batch_fn,calculateBatchUnitCost,services/batchBusinessLogic.ts,components/BatchProductionRecordView.tsx,computes unit cost from ledger + overhead
+ledger_fn,sanitizeLedgerWritePayload,services/ledgerWriteContract.ts,services/sheetsApi.ts|Backend_AppsScript.gs,enforces directional pricing and strips non-canonical keys
+ui_root,App,App.tsx,index.tsx|services/sheetsApi.ts,top-level state orchestration and sync wiring
+ui_tab_set,AppTabId,config/accessControl.ts,App.tsx|server.js,canonical top-level app tab ids used by access/scope rules
+firebase_client,auth/firebase init,lib/firebase.ts,App.tsx|components/LoginView.tsx|utils/firestoreHealth.ts,authentication and firebase bootstrap

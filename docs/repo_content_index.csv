@@ -1,0 +1,91 @@
+file_path,category,line_count,primary_content_hint,key_symbols,related_files_or_modules
+.dockerignore,repo-meta,18,.git,,
+.editorconfig,repo-meta,12,root = true,,
+.env.example,environment,12,env_keys:VITE_FIREBASE_API_KEY|VITE_FIREBASE_AUTH_DOMAIN|VITE_FIREBASE_PROJECT_ID|VITE_FIREBASE_STORAGE_BUCKET|VITE_FIREBASE_MESSAGING_SENDER_ID|VITE_FIREBASE_APP_ID|VITE_FIREBASE_MEASUREMENT_ID|GOOGLE_SHEETS_API_URL|GEMINI_API_KEY,,
+.gcloudignore,repo-meta,18,.git,,
+.gitignore,repo-meta,28,logs,,
+.prettierignore,repo-meta,2,dist,,
+.prettierrc.json,repo-meta,6,"'semi': true,",,
+[full_path_of_file_1],root-app,0,binary_or_nontext_14bytes,,
+[full_path_of_file_2],root-app,0,binary_or_nontext_14bytes,,
+App.tsx,root-app,867,"Component, Product, BOMItem, InventoryTransaction,",warnLedgerMigrationGaps|createdAt|resolveBatchIdentity|normalizeBatchIdentity,react|lib/firebase.ts|config/accessControl.ts|components/Layout.tsx|components/LoginView.tsx|components/inventory/InventoryManagerView.tsx|components/MasterDataView.tsx|components/ManufacturingPlanningView.tsx|components/BatchProductionRecordView.tsx|components/SettingsView.tsx|components/FirestoreHealthCheck.tsx|constants.ts
+app.yaml,root-app,5,runtime: nodejs18,,
+Backend_AppsScript.gs,backend-runtime,907,const SCHEMA_VERSION = 3.6;,doGet|doPost|handleRequest|handleSaveRecipeBatch|syncAllData|getTableData|insertRow|updateRow|deleteRow|getSheetHeaders,
+components/BatchProductionRecordView.tsx,frontend-component,767,"Product, Component, BOMItem, IngredientBatch, BatchRecord,",BatchProductionRecordView|mm|handleCreateBatch|handleConfirmIssue|handleCancelIssue|handleAdvanceStatus|handleFinalRelease|renderStageControls,react|services/logic.ts|services/batchBusinessLogic.ts|services/qcRegistry.ts|constants.ts
+components/BriefView.tsx,frontend-component,112,interface Props {,BriefView|copyToClipboard,react|types.ts|services/logic.ts|services/geminiService.ts|lucide-react
+components/FeasibilityView.tsx,frontend-component,186,interface Props {,FeasibilityView|addPlanItem|removePlanItem|updateItem,react|types.ts|services/logic.ts|services/batchSkuDefaults.ts|lucide-react|recharts
+components/FirestoreHealthCheck.tsx,frontend-component,10,return (,FirestoreHealthCheck,react|lucide-react
+components/FirestoreTest.tsx,frontend-component,9,return (,FirestoreTest,react
+components/inventory/ComponentDispatch.tsx,frontend-component,1250,interface Props {,ComponentDispatch|stripLeadingCode|resolveCategoryLabel|formatComponentListLabel|resolveItemDisplay|resolveGroupLabel|groupDelta|getGroupState|updateGroupState|handleReserve,react|types.ts|lucide-react|services/sheetsApi.ts|services/ledgerStock.ts|services/ledgerTime.ts|masterdata/rawComponentRegistry.ts
+components/inventory/ComponentReception.tsx,frontend-component,1183,interface Props {,ComponentReception|stripLeadingCode|resolveCategoryLabel|formatComponentListLabel|statusLower|seq|resolveQCCollision|handleOpenEdit|handleRequestDelete|handleRequestRelease,react|types.ts|lucide-react|masterdata/rawComponentRegistry.ts
+components/inventory/inventory-ui.css,frontend-style,122,inventory_ui_theme_variables_and_tailwind_class_overrides,--inv-bg|--inv-primary|.inventory-ui,components/inventory/InventoryManagerView.tsx|components/inventory/ComponentReception.tsx|components/inventory/ProductReception.tsx
+components/inventory/InventoryDashboard.tsx,frontend-component,673,const stripLeadingCode = (val: string | number | undefined | null): string => {,InventoryDashboard|stripLeadingCode|normalizeText|normalizeStatusKey|isRejectedStatus|resolveCategoryLabel|formatComponentListLabel|toggleCategory|toggleItem|downloadCSV,react|types.ts|lucide-react|masterdata/rawComponentRegistry.ts|services/ledgerStock.ts|services/ledgerPricing.ts
+components/inventory/InventoryManagerView.tsx,frontend-component,238,"Component,",InventoryManagerView|handleEditLotInit,react|components/inventory/ProductReception.tsx|components/inventory/ProductDispatch.tsx|components/inventory/ComponentReception.tsx|components/inventory/ComponentDispatch.tsx|components/inventory/InventoryDashboard.tsx|components/inventory/POSummaryView.tsx|components/inventory/TransactionLogs.tsx|lucide-react|config/accessControl.ts
+components/inventory/POSummaryView.tsx,frontend-component,338,interface Props {,POSummaryView|asCurrency|asPercent,react|lucide-react|types.ts|services/poSummary.ts
+components/inventory/ProductDispatch.tsx,frontend-component,2049,interface Props {,ProductDispatch|getAvailableBatches|handleAddToStaging|handleUpdateStagedField|handleRemoveStaged|isTransfer|downloadHistoryCSV,react|types.ts|lucide-react|services/ledgerStock.ts|services/ledgerPricing.ts|services/ledgerTime.ts
+components/inventory/ProductReception.tsx,frontend-component,1137,interface Props {,ProductReception|normalizeStatus|yy|handleBlur|loadForEdit|handleEditTx|handleDeleteTx,react|types.ts|lucide-react|services/ledgerTime.ts
+components/inventory/TransactionLogs.tsx,frontend-component,431,const stripLeadingCode = (val: string | number | undefined | null): string => {,TransactionLogs|stripLeadingCode|resolveCategoryLabel|formatComponentListLabel|getBatchRemaining|batch|downloadTxCSV|resolveItemName|eventKind,react|types.ts|lucide-react|services/ledgerStock.ts|services/ledgerTime.ts|masterdata/rawComponentRegistry.ts
+components/Layout.tsx,frontend-component,79,interface LayoutProps {,Layout,react|lucide-react
+components/LoginView.tsx,frontend-component,244,interface LoginViewProps {,LoginView|toggleMode|toggleReset,react|lib/firebase.ts|lucide-react
+components/ManufacturingPlanningView.tsx,frontend-component,149,interface Props {,ManufacturingPlanningView,react|types.ts|lucide-react|components/planning/CostingTool.tsx|components/planning/BudgetingTool.tsx|components/planning/AlertLinesTool.tsx|components/planning/ScenarioDecisionTool.tsx|config/accessControl.ts
+components/master/FinishedProductsView.tsx,frontend-component,1474,"FinishedProductSkuCategoryOptions,",FinishedProductsView|buildPersistableProductPayload|warnUnexpectedProductPersistKeys|stripLeadingCode|category|format|toggleProductSort|handleSuggestSkuId|handleEditProductInit|initiateDelete,react|types.ts|lucide-react|constants.ts|masterdata/rawComponentRegistry.ts|services/sheetsApi.ts
+components/master/RawComponentsView.tsx,frontend-component,1042,interface Props {,RawComponentsView|cleanName|stripLeadingCode|itemName|resolveCategoryLabel|formatComponentListLabel|toggleItemSort|handleEditItem|cancelEdit|handleCreateCategory,react|types.ts|lucide-react|utils/componentIdRules.ts|masterdata/rawComponentRegistry.ts|constants.ts
+components/MasterDataView.tsx,frontend-component,156,interface Props {,MasterDataView,react|types.ts|lucide-react|services/sheetAdapter.ts|services/sheetsSchema.ts|components/master/RawComponentsView.tsx|components/master/FinishedProductsView.tsx|config/accessControl.ts
+components/PlanBuilderView.tsx,frontend-component,237,interface Props {,PlanBuilderView|handleManualAdd|handleAutoSuggest|applySuggestedPlan|getPriorityColor,react|types.ts|services/logic.ts|lucide-react
+components/planning/AlertLinesTool.tsx,frontend-component,137,interface Props {,AlertLinesTool,react|types.ts|services/logic.ts|services/ledgerTime.ts|lucide-react
+components/planning/BudgetingTool.tsx,frontend-component,199,interface Props {,BudgetingTool,react|types.ts|services/sheetsApi.ts|services/ledgerStock.ts|services/ledgerPricing.ts|lucide-react
+components/planning/CostingTool.tsx,frontend-component,384,interface Props {,CostingTool|buildPriceOptions|buildCostingLine|handleLoadCostingBOM|handleAddManualLine|handleUpdateCostingLine|handleUpdateCostingLinePriceSource|handleRemoveCostingLine|utilities,react|types.ts|services/sheetsApi.ts|services/ledgerPricing.ts|services/batchSkuDefaults.ts|lucide-react
+components/planning/ScenarioDecisionTool.tsx,frontend-component,327,interface Props {,ScenarioDecisionTool|utilization|addItem|removeItem,react|types.ts|services/logic.ts|services/batchSkuDefaults.ts|services/geminiService.ts|services/ledgerPricing.ts|lucide-react|recharts
+components/ReorderView.tsx,frontend-component,139,interface Props {,ReorderView,react|types.ts|services/logic.ts|lucide-react
+components/SettingsView.tsx,frontend-component,60,interface Props {,SettingsView,react|types.ts|lucide-react
+config/accessControl.ts,config,681,"'admin@example.com': 'ADMIN',",USER_ROLES|SUBTAB_KEYS|ROLE_ACCESS_CONFIG|ROLE_SUBTAB_ACCESS_CONFIG|getUserRole|isUserAllowed|getAllowedTabs|getSubTabPermission|canEditTab|canViewTab,types.ts
+config/accessPolicyLoader.js,config,179,"const accessControlPath = path.resolve(process.cwd(), 'config', 'accessControl.ts');",getAccessPolicy|getRoleForEmail|canViewTab|canEditTab|getSubTabPermission|canViewSubTab|canEditSubTab|canViewAnyTab|canEditAnyTab|canViewAnyScope,fs|path
+constants.ts,root-app,32,return GOOGLE_SHEETS_API_URL;,GOOGLE_SHEETS_API_URL|getSheetsApiUrl|MOCK_PRODUCTS|MOCK_INVENTORY|MOCK_BOM|MOCK_OPEN_PO|MOCK_SUPPLIERS|MOCK_DEMAND,types.ts|masterdata/rawComponentRegistry.ts
+Dockerfile,root-app,19,FROM node:20-alpine AS build,,
+docs/backend_header_summary.csv,documentation,220,canonical_sheet_headers_aliases_and_required_hints,,services/sheetsSchema.ts|Backend_AppsScript.gs|App.tsx
+docs/HEADER_POLICY.md,documentation,28,"This policy defines canonical Google Sheet headers to keep, plus legacy names that remain backward-compatible through alias mapping.",,
+docs/important_names_glossary.csv,documentation,39,canonical_names_for_sheets_routes_ids_modules_and_ui_tabs,,docs/repo_content_index.csv|docs/backend_header_summary.csv
+docs/repo_content_index.csv,documentation,93,repo_file_inventory_with_key_symbols_and_cross_links,,docs/important_names_glossary.csv|docs/backend_header_summary.csv
+docs/TASK_TEMPLATE.md,documentation,35,`<short-label>`,,
+index.html,root-app,83,<!DOCTYPE html>,,
+index.tsx,root-app,14,const rootElement = document.getElementById('root');,,react|react-dom/client|App.tsx
+lib/firebase.ts,library,145,type AuthUser = { email?: string | null } | null;,getAuth|auth|app|db|analytics|env|readEnv|getRuntime,
+lib/productDescriptionMap.ts,library,46,keywords: string[];,PRODUCT_MAPPINGS|resolveSku,
+masterdata/finishedProductSkuRules.ts,master-data,88,"{ code: '01', label: 'Commercial Product' },",FinishedProductSkuCategoryOptions|normalizeVersion|normalizeFormatVariant|buildFinishedProductSkuId|suggestFinishedProductSkuId,masterdata/rawComponentRegistry.ts
+masterdata/rawComponentRegistry.ts,master-data,260,code: string;,SKU_PREFIX|FAMILY_DEFINITIONS|CONSUMABLE_DEFINITIONS|DISPENSING_CORE_MAP|PALLET_LOGISTICS_CORE_MAP|NAMING_RULES|RAW_COMPONENT_REGISTRY|getTypeConfig|formatCategoryDisplay,types.ts
+metadata.json,root-app,4,"'name': 'Manufacturing Management System',",,
+nginx.conf,root-app,19,server {,,
+package-lock.json,dependency-manifest,4791,"'name': 'manufacturing-management-system',",,
+package.json,dependency-manifest,40,"'name': 'manufacturing-management-system',",,
+Procfile,root-app,1,web: npm run start,,
+README.md,root-app,147,Vite + React + TypeScript application.,,
+scripts/deploy-cloud-run.sh,ops-script,68,set -euo pipefail,,
+scripts/secret-scan.sh,ops-script,17,set -euo pipefail,,
+server.js,backend-runtime,484,"getRoleForEmail,",isWriteMethod|getRequestEmail|resolveRequestContext|deny|authorizeEntityAccess|parseJsonSafe|getBodyObject|validateBatchMasterWrite|buildBaseSync,express|path|url|@google/genai
+services/apiService.ts,backend-service,82,"Product, Component, BOMItem, InventoryTransaction,",GoogleSheetsService,services/ledgerWriteContract.ts
+services/batchBusinessLogic.ts,backend-service,211,"Component,",deriveBatchStatus|getBatchStockLevel|calculateBatchUnitCost,services/ledgerStock.ts|services/ledgerPricing.ts
+services/batchSkuDefaults.ts,backend-service,96,default_batch_kg: number;,FALLBACK_DEFAULT_BATCH_KG|FALLBACK_TIME_PER_KG|buildBatchSkuDefaults|toPositiveNumber|getRecordTimestamp,types.ts
+services/finishedProductsService.ts,backend-service,54,return allProducts.filter(p =>,getFinishedProducts|getFinishedProductBySkuId|getFinishedProductRecipe,types.ts
+services/firestore/base.ts,backend-firestore,19,id?: string;,listDocs|upsertDoc|addDocAutoId,
+services/firestore/items.ts,backend-firestore,26,id: string;,seedIngredientsFromConstants|listMasterIngredients,types.ts
+services/firestore/products.ts,backend-firestore,24,sku_id: string;,seedProductsFromConstants|listMasterProducts,types.ts
+services/geminiService.ts,backend-service,199,"const generateViaProxy = async (model: string, contents: any): Promise<string> => {",generateOpsBrief|generatePlanningBrief|parseDeliveryNote|parseQCSheet,types.ts
+services/googleSheetsService.ts,backend-service,122,"Product, Component, BOMItem, InventoryTransaction,",GoogleSheetsService,services/ledgerWriteContract.ts|services/sheetsSchema.ts
+services/ledgerPricing.ts,backend-service,144,interface LedgerPricingContext {,resolveLedgerUnitCost|resolveLedgerUnitSalePrice|buildLatestComponentUnitCostMap|toNumber|normalizeKey|isDev|warnOnce|resolveItemMasterCost|findRawLotUnitCost|findProductBatchUnitCost,types.ts|services/ledgerTime.ts
+services/ledgerStock.ts,backend-service,218,"const KNOWN_LOCATIONS = ['Northgate', 'Middlegate'] as const;",UNBATCHED_KEY|assertLedgerStockSnapshot|computeLedgerStockLevels|normalizeText|normalizeStatus|toNearZero|makeQuantityState|ensureLocationState|ensureBatchLocationState|isBlockedReason,types.ts
+services/ledgerTime.ts,backend-service,38,const toOptionalString = (value: unknown): string | undefined => {,resolveLedgerEventTime|resolveLedgerAuditTime|normalizeLedgerTransactionTimes|toOptionalString,types.ts
+services/ledgerWriteContract.ts,backend-service,51,const LEDGER_WRITE_ALLOWED_KEY_SET = new Set<string>(INVENTORY_LEDGER_WRITE_KEYS as readonly string[]);,sanitizeLedgerWritePayload|isDev|isMeaningfulValue|normalizeUpper,services/sheetsSchema.ts
+services/logic.ts,backend-service,396,"Product,",runPlanningEngine|generateReorderSuggestions|allocateIngredients|checkFeasibility|buildSuggestedSchedule|getReq|getDaysDifference,services/ledgerStock.ts|services/batchSkuDefaults.ts
+services/poSummary.ts,backend-service,292,id: string;,buildPoSummaryModel|toNumber|normalize|resolveLineKind|resolveReference|uniqueValueMapByItemId|resolveLedgerUnitCost|resolveBatchMasterUnitCost|resolveLedgerUnitSalePrice,types.ts
+services/qcRegistry.ts,backend-service,52,'DEFAULT': {,QC_TEMPLATES|getTemplateForSku,types.ts
+services/sheetAdapter.ts,backend-service,158,const STRING_IDENTITY_KEYS = new Set<string>([,parseGridToObjects|normalizeObjects|objectToRow|isIdentityKey|parseValueByKey|warnDeprecatedMasterStockFieldsIfPresent,services/sheetsSchema.ts
+services/sheetsApi.ts,backend-service,204,"InventoryTransaction,",setApiUserContext|syncBaseData|syncBomData|syncTransactionData|syncAllData|addLedgerTxn|updateLedgerTxn|deleteLedgerTxn|addRawComponentLot|updateRawComponentLot,constants.ts|services/ledgerWriteContract.ts|services/sheetsSchema.ts
+services/sheetsSchema.ts,backend-service,243,"'component_id',",COMPONENT_KEYS|PRODUCT_KEYS|BOM_KEYS|BATCH_MASTER_KEYS|BATCH_EVENT_KEYS|BATCH_COST_KEYS|BPR_SNAPSHOT_KEYS|PLANNING_REPORT_KEYS|CATEGORY_KEYS|INVENTORY_TRANSACTION_KEYS,
+services/transactionSchema.ts,backend-service,89,const coerceOptionalTrimmedString = z.preprocess((value) => {,validateAndNormalizeTransactions|fallback|toRequiredString|toOptionalString,zod|types.ts|services/ledgerTime.ts
+tsconfig.json,root-app,28,'compilerOptions': {,,
+types.ts,root-app,392,| 'INGREDIENT',,
+utils/componentIdRules.ts,utility,304,type: ComponentType;,normalizeComponentName|validateCore|extractCoreFromComponentId|buildComponentIdWithCore|generateComponentId|getName3LetterAbbr|getFamilyAbbr|getFamilyCode|getConsumableAbbr|getConsumableCode,types.ts|masterdata/rawComponentRegistry.ts
+utils/dualPathItems.ts,utility,64,dual_path_item_detection_and_duplicate_dispatch_guard,DUAL_PATH_SYSTEM_IDS|DUAL_PATH_FORMAT_KEYWORDS|isDualPathSystemId|isDualPathFormat|isDualPathItem|findDualPathDuplicateEvent,types.ts|services/ledgerTime.ts|components/inventory/ProductDispatch.tsx
+utils/firestoreHealth.ts,utility,10,return false;,isFirestoreOnline|initializeHealthDoc,
+utils/idRules.ts,utility,50,"suggestFinishedProductSkuId,",generateSkuId,masterdata/rawComponentRegistry.ts
+vite.config.ts,root-app,24,return {,,path|vite|@vitejs/plugin-react

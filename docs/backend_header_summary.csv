@@ -1,0 +1,220 @@
+backend_area,sheet_or_entity,canonical_header,aliases_supported,required_hint,source_file,notes
+Google Sheets schema,items_master,component_id,,core_identifier,services/sheetsSchema.ts,
+Google Sheets schema,items_master,id_core,,core_identifier,services/sheetsSchema.ts,
+Google Sheets schema,items_master,component_name,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,items_master,type,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,items_master,category,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,items_master,subcategory,unit|size|variant,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,items_master,default_unit,default_uom|uom|packaging_type|packaging|u_o_m,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,items_master,unitCost,unit_cost|cost_per_unit|material_cost|cost_price,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,items_master,version,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,items_master,notes,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,items_master,updatedBy,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,items_master,createdAt,created_at|created_on|event_time|event_timestamp,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,items_master,updatedAt,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,products_master,sku_id,,core_identifier,services/sheetsSchema.ts,
+Google Sheets schema,products_master,sku_name,,core_identifier,services/sheetsSchema.ts,
+Google Sheets schema,products_master,family,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,products_master,category,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,products_master,format,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,products_master,default_unit,default_uom|uom|packaging_type|packaging|u_o_m,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,products_master,unitProductionCost,unit_production_cost|unit_cost|cost_per_kg|unit_cost_per_kg,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,products_master,notes,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,products_master,updatedBy,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,products_master,createdAt,created_at|created_on|event_time|event_timestamp,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,products_master,updatedAt,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,recipes,sku_id,,core_identifier,services/sheetsSchema.ts,
+Google Sheets schema,recipes,component_id,,core_identifier,services/sheetsSchema.ts,
+Google Sheets schema,recipes,component_type,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,recipes,line_kind,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,recipes,ref_type,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,recipes,ref_id,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,recipes,qty_per_kg,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,recipes,unit,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,recipes,notes,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,recipes,line_order,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,recipes,updatedBy,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,recipes,createdAt,created_at|created_on|event_time|event_timestamp,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,recipes,updatedAt,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,batches_master,batch_id,,core_identifier,services/sheetsSchema.ts,
+Google Sheets schema,batches_master,id,txn_id|txnid|txnId|transaction_id|transactionid|record_id|ledger_id,core_identifier,services/sheetsSchema.ts,
+Google Sheets schema,batches_master,batch_number,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,batches_master,batchType,batch_type,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,batches_master,parentBulkBatchId,parent_bulk_batch_id|parent_bulk_id|bulk_parent_batch_id,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,batches_master,productSku,product_sku|sku|product|product_id,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,batches_master,productName,product_name|name|sku_name|product_label,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,batches_master,default_batch_kg,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,batches_master,time_per_kg,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,batches_master,plannedQuantity,planned_qty|planned_quantity|target_qty|plan_qty,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,batches_master,actualYield,actual_yield|yield|qty_actual|actual_qty,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,batches_master,status,current_status|batch_status|state,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,batches_master,location,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,batches_master,unitProductionCost,unit_production_cost|unit_cost|cost_per_kg|unit_cost_per_kg,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,batches_master,createdAt,created_at|created_on|event_time|event_timestamp,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,batches_master,updatedAt,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,batch_events_ledger,batch_id,,core_identifier,services/sheetsSchema.ts,
+Google Sheets schema,batch_events_ledger,stage_code,,core_identifier,services/sheetsSchema.ts,
+Google Sheets schema,batch_events_ledger,status_after,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,batch_events_ledger,operator_name,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,batch_events_ledger,timestamp,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,batch_events_ledger,equipment_id,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,batch_events_ledger,notes,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,batch_events_ledger,updatedAt,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,batch_costing_ledger,batch_id,,core_identifier,services/sheetsSchema.ts,
+Google Sheets schema,batch_costing_ledger,category,,core_identifier,services/sheetsSchema.ts,
+Google Sheets schema,batch_costing_ledger,amount,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,batch_costing_ledger,description,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,batch_costing_ledger,posted_at,date|timestamp|posted_on|posting_date,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,batch_costing_ledger,posted_by,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,bpr_snapshots,snapshot_id,,core_identifier,services/sheetsSchema.ts,
+Google Sheets schema,bpr_snapshots,batch_id,,core_identifier,services/sheetsSchema.ts,
+Google Sheets schema,bpr_snapshots,snapshot_version,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,bpr_snapshots,created_at,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,bpr_snapshots,created_by,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,bpr_snapshots,payload_json,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,bpr_snapshots,stage_scope,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,planning_reports,report_id,,core_identifier,services/sheetsSchema.ts,
+Google Sheets schema,planning_reports,product_sku,,core_identifier,services/sheetsSchema.ts,
+Google Sheets schema,planning_reports,product_name,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,planning_reports,batch_size,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,planning_reports,total_cost,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,planning_reports,cost_per_unit,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,planning_reports,breakdown_json,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,planning_reports,created_at,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,planning_reports,created_by,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,items_category_master,type,,core_identifier,services/sheetsSchema.ts,
+Google Sheets schema,items_category_master,category_code,,core_identifier,services/sheetsSchema.ts,
+Google Sheets schema,items_category_master,category_label,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,items_category_master,createdAt,created_at|created_on|event_time|event_timestamp,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,items_category_master,updatedAt,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,inventory_ledger,id,txn_id|txnid|txnId|transaction_id|transactionid|record_id|ledger_id,core_identifier,services/sheetsSchema.ts,
+Google Sheets schema,inventory_ledger,type,,core_identifier,services/sheetsSchema.ts,
+Google Sheets schema,inventory_ledger,category,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,inventory_ledger,itemId,item_id|sku|component_id|component|material_id,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,inventory_ledger,itemName,item_name|name|description|component_name|material_name,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,inventory_ledger,quantity,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,inventory_ledger,unit,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,inventory_ledger,location,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,inventory_ledger,supplier,supplier_name|vendor|source|supplier_code,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,inventory_ledger,unitCost,unit_cost|cost_per_unit|material_cost|cost_price,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,inventory_ledger,unitSalePrice,unit_sale_price|sale_price|sales_price|dispatch_price,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,inventory_ledger,batchNumber,batch_number|batch|qc_number|lot_number|qc|qc_#|qc #|qc id|lot|lot #|lot_#|batch #|batch_#|batch_no|lot_no|qc_no|batch_id|batchid,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,inventory_ledger,reason,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,inventory_ledger,notes,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,inventory_ledger,reference,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,inventory_ledger,salesRep,sales rep|sales_rep|Sales Rep|salesrep,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,inventory_ledger,user,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,inventory_ledger,updatedBy,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,inventory_ledger,editReason,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,inventory_ledger,sourceTab,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,inventory_ledger,createdAt,created_at|created_on|event_time|event_timestamp,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,inventory_ledger,updatedAt,,standard_field,services/sheetsSchema.ts,
+Ledger write schema,inventory_ledger (write contract),id,txn_id|txnid|txnId|transaction_id|transactionid|record_id|ledger_id,core_identifier,services/sheetsSchema.ts,payload keys allowed by write sanitizer
+Ledger write schema,inventory_ledger (write contract),type,,core_identifier,services/sheetsSchema.ts,payload keys allowed by write sanitizer
+Ledger write schema,inventory_ledger (write contract),category,,standard_field,services/sheetsSchema.ts,payload keys allowed by write sanitizer
+Ledger write schema,inventory_ledger (write contract),itemId,item_id|sku|component_id|component|material_id,standard_field,services/sheetsSchema.ts,payload keys allowed by write sanitizer
+Ledger write schema,inventory_ledger (write contract),itemName,item_name|name|description|component_name|material_name,standard_field,services/sheetsSchema.ts,payload keys allowed by write sanitizer
+Ledger write schema,inventory_ledger (write contract),quantity,,standard_field,services/sheetsSchema.ts,payload keys allowed by write sanitizer
+Ledger write schema,inventory_ledger (write contract),unit,,standard_field,services/sheetsSchema.ts,payload keys allowed by write sanitizer
+Ledger write schema,inventory_ledger (write contract),location,,standard_field,services/sheetsSchema.ts,payload keys allowed by write sanitizer
+Ledger write schema,inventory_ledger (write contract),unitCost,unit_cost|cost_per_unit|material_cost|cost_price,standard_field,services/sheetsSchema.ts,payload keys allowed by write sanitizer
+Ledger write schema,inventory_ledger (write contract),unitSalePrice,unit_sale_price|sale_price|sales_price|dispatch_price,standard_field,services/sheetsSchema.ts,payload keys allowed by write sanitizer
+Ledger write schema,inventory_ledger (write contract),batchNumber,batch_number|batch|qc_number|lot_number|qc|qc_#|qc #|qc id|lot|lot #|lot_#|batch #|batch_#|batch_no|lot_no|qc_no|batch_id|batchid,standard_field,services/sheetsSchema.ts,payload keys allowed by write sanitizer
+Ledger write schema,inventory_ledger (write contract),reason,,standard_field,services/sheetsSchema.ts,payload keys allowed by write sanitizer
+Ledger write schema,inventory_ledger (write contract),notes,,standard_field,services/sheetsSchema.ts,payload keys allowed by write sanitizer
+Ledger write schema,inventory_ledger (write contract),reference,,standard_field,services/sheetsSchema.ts,payload keys allowed by write sanitizer
+Ledger write schema,inventory_ledger (write contract),salesRep,sales rep|sales_rep|Sales Rep|salesrep,standard_field,services/sheetsSchema.ts,payload keys allowed by write sanitizer
+Ledger write schema,inventory_ledger (write contract),user,,standard_field,services/sheetsSchema.ts,payload keys allowed by write sanitizer
+Ledger write schema,inventory_ledger (write contract),updatedBy,,standard_field,services/sheetsSchema.ts,payload keys allowed by write sanitizer
+Ledger write schema,inventory_ledger (write contract),editReason,,standard_field,services/sheetsSchema.ts,payload keys allowed by write sanitizer
+Ledger write schema,inventory_ledger (write contract),sourceTab,,standard_field,services/sheetsSchema.ts,payload keys allowed by write sanitizer
+Ledger write schema,inventory_ledger (write contract),createdAt,created_at|created_on|event_time|event_timestamp,standard_field,services/sheetsSchema.ts,payload keys allowed by write sanitizer
+Ledger write schema,inventory_ledger (write contract),updatedAt,,standard_field,services/sheetsSchema.ts,payload keys allowed by write sanitizer
+Google Sheets schema,system_audit_log,log_id,,core_identifier,services/sheetsSchema.ts,
+Google Sheets schema,system_audit_log,timestamp,,core_identifier,services/sheetsSchema.ts,
+Google Sheets schema,system_audit_log,actor,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,system_audit_log,category,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,system_audit_log,action_type,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,system_audit_log,entity_id,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,system_audit_log,details,,standard_field,services/sheetsSchema.ts,
+Google Sheets schema,system_audit_log,diff_payload,,standard_field,services/sheetsSchema.ts,
+Apps Script required headers,inventory_ledger,id,txn_id|txnid|txnId|transaction_id|transactionid|record_id|ledger_id,required_identifier,Backend_AppsScript.gs,validated by assertInventoryLedgerHeaders()
+Apps Script required headers,inventory_ledger,type,,required_identifier,Backend_AppsScript.gs,validated by assertInventoryLedgerHeaders()
+Apps Script required headers,inventory_ledger,category,,required_by_backend,Backend_AppsScript.gs,validated by assertInventoryLedgerHeaders()
+Apps Script required headers,inventory_ledger,itemId,item_id|sku|component_id|component|material_id,required_by_backend,Backend_AppsScript.gs,validated by assertInventoryLedgerHeaders()
+Apps Script required headers,inventory_ledger,itemName,item_name|name|description|component_name|material_name,required_by_backend,Backend_AppsScript.gs,validated by assertInventoryLedgerHeaders()
+Apps Script required headers,inventory_ledger,quantity,,required_by_backend,Backend_AppsScript.gs,validated by assertInventoryLedgerHeaders()
+Apps Script required headers,inventory_ledger,unit,,required_by_backend,Backend_AppsScript.gs,validated by assertInventoryLedgerHeaders()
+Apps Script required headers,inventory_ledger,location,,required_by_backend,Backend_AppsScript.gs,validated by assertInventoryLedgerHeaders()
+Apps Script required headers,inventory_ledger,unitSalePrice,unit_sale_price|sale_price|sales_price|dispatch_price,required_by_backend,Backend_AppsScript.gs,validated by assertInventoryLedgerHeaders()
+Apps Script required headers,inventory_ledger,batchNumber,batch_number|batch|qc_number|lot_number|qc|qc_#|qc #|qc id|lot|lot #|lot_#|batch #|batch_#|batch_no|lot_no|qc_no|batch_id|batchid,required_by_backend,Backend_AppsScript.gs,validated by assertInventoryLedgerHeaders()
+Apps Script required headers,inventory_ledger,reason,,required_by_backend,Backend_AppsScript.gs,validated by assertInventoryLedgerHeaders()
+Apps Script required headers,inventory_ledger,notes,,required_by_backend,Backend_AppsScript.gs,validated by assertInventoryLedgerHeaders()
+Apps Script required headers,inventory_ledger,reference,,required_by_backend,Backend_AppsScript.gs,validated by assertInventoryLedgerHeaders()
+Apps Script required headers,inventory_ledger,user,,required_by_backend,Backend_AppsScript.gs,validated by assertInventoryLedgerHeaders()
+Apps Script required headers,inventory_ledger,sourceTab,,required_by_backend,Backend_AppsScript.gs,validated by assertInventoryLedgerHeaders()
+Apps Script required headers,inventory_ledger,createdAt,created_at|created_on|event_time|event_timestamp,required_by_backend,Backend_AppsScript.gs,validated by assertInventoryLedgerHeaders()
+Apps Script required headers,inventory_ledger,updatedAt,,required_by_backend,Backend_AppsScript.gs,validated by assertInventoryLedgerHeaders()
+Apps Script required headers,recipes (recipes_batch POST),sku_id,,required_identifier,Backend_AppsScript.gs,ensureHeaders() in handleSaveRecipeBatch()
+Apps Script required headers,recipes (recipes_batch POST),component_id,,required_identifier,Backend_AppsScript.gs,ensureHeaders() in handleSaveRecipeBatch()
+Apps Script required headers,recipes (recipes_batch POST),qty_per_kg,,required_by_endpoint,Backend_AppsScript.gs,ensureHeaders() in handleSaveRecipeBatch()
+Apps Script required headers,recipes (recipes_batch POST),unit,,required_by_endpoint,Backend_AppsScript.gs,ensureHeaders() in handleSaveRecipeBatch()
+Apps Script required headers,recipes (recipes_batch POST),component_type,,required_by_endpoint,Backend_AppsScript.gs,ensureHeaders() in handleSaveRecipeBatch()
+Apps Script required headers,recipes (recipes_batch POST),line_kind,,required_by_endpoint,Backend_AppsScript.gs,ensureHeaders() in handleSaveRecipeBatch()
+Apps Script required headers,recipes (recipes_batch POST),notes,,required_by_endpoint,Backend_AppsScript.gs,ensureHeaders() in handleSaveRecipeBatch()
+Apps Script required headers,recipes (recipes_batch POST),line_order,,required_by_endpoint,Backend_AppsScript.gs,ensureHeaders() in handleSaveRecipeBatch()
+Apps Script required headers,recipes (recipes_batch POST),updatedBy,,required_by_endpoint,Backend_AppsScript.gs,ensureHeaders() in handleSaveRecipeBatch()
+Apps Script required headers,recipes (recipes_batch POST),createdAt,created_at|created_on|event_time|event_timestamp,required_by_endpoint,Backend_AppsScript.gs,ensureHeaders() in handleSaveRecipeBatch()
+Apps Script required headers,recipes (recipes_batch POST),updatedAt,,required_by_endpoint,Backend_AppsScript.gs,ensureHeaders() in handleSaveRecipeBatch()
+Apps Script required headers,recipes (recipes_batch POST),schemaVersion,,required_by_endpoint,Backend_AppsScript.gs,ensureHeaders() in handleSaveRecipeBatch()
+Frontend-normalized schema,raw_component_lot,qc_number,,core_identifier,App.tsx,normalized via RAW_LOT_KEYS in sync pipeline
+Frontend-normalized schema,raw_component_lot,itemId,item_id|sku|component_id|component|material_id,core_identifier,App.tsx,normalized via RAW_LOT_KEYS in sync pipeline
+Frontend-normalized schema,raw_component_lot,received_qty,,app_state_field,App.tsx,normalized via RAW_LOT_KEYS in sync pipeline
+Frontend-normalized schema,raw_component_lot,unit,,app_state_field,App.tsx,normalized via RAW_LOT_KEYS in sync pipeline
+Frontend-normalized schema,raw_component_lot,unit_price,,app_state_field,App.tsx,normalized via RAW_LOT_KEYS in sync pipeline
+Frontend-normalized schema,raw_component_lot,location,,app_state_field,App.tsx,normalized via RAW_LOT_KEYS in sync pipeline
+Frontend-normalized schema,raw_component_lot,supplier,supplier_name|vendor|source|supplier_code,app_state_field,App.tsx,normalized via RAW_LOT_KEYS in sync pipeline
+Frontend-normalized schema,raw_component_lot,deliveryDate,,app_state_field,App.tsx,normalized via RAW_LOT_KEYS in sync pipeline
+Frontend-normalized schema,raw_component_lot,mfgBatch,,app_state_field,App.tsx,normalized via RAW_LOT_KEYS in sync pipeline
+Frontend-normalized schema,raw_component_lot,mfgDate,,app_state_field,App.tsx,normalized via RAW_LOT_KEYS in sync pipeline
+Frontend-normalized schema,raw_component_lot,expDate,,app_state_field,App.tsx,normalized via RAW_LOT_KEYS in sync pipeline
+Frontend-normalized schema,raw_component_lot,qcStatus,,app_state_field,App.tsx,normalized via RAW_LOT_KEYS in sync pipeline
+Frontend-normalized schema,raw_component_lot,qcNotes,,app_state_field,App.tsx,normalized via RAW_LOT_KEYS in sync pipeline
+Frontend-normalized schema,raw_component_lot,coaStored,,app_state_field,App.tsx,normalized via RAW_LOT_KEYS in sync pipeline
+Frontend-normalized schema,raw_component_lot,sdsStored,,app_state_field,App.tsx,normalized via RAW_LOT_KEYS in sync pipeline
+Frontend-normalized schema,raw_component_lot,tdsStored,,app_state_field,App.tsx,normalized via RAW_LOT_KEYS in sync pipeline
+Frontend-normalized schema,raw_component_lot,ph,,app_state_field,App.tsx,normalized via RAW_LOT_KEYS in sync pipeline
+Frontend-normalized schema,raw_component_lot,titration,,app_state_field,App.tsx,normalized via RAW_LOT_KEYS in sync pipeline
+Frontend-normalized schema,raw_component_lot,appearance,,app_state_field,App.tsx,normalized via RAW_LOT_KEYS in sync pipeline
+Frontend-normalized schema,raw_component_lot,lodMoisture,,app_state_field,App.tsx,normalized via RAW_LOT_KEYS in sync pipeline
+Frontend-normalized schema,raw_component_lot,cfu,,app_state_field,App.tsx,normalized via RAW_LOT_KEYS in sync pipeline
+Frontend-normalized schema,raw_component_lot,manufacturer,,app_state_field,App.tsx,normalized via RAW_LOT_KEYS in sync pipeline
+Frontend-normalized schema,raw_component_lot,checkMaterial,,app_state_field,App.tsx,normalized via RAW_LOT_KEYS in sync pipeline
+Frontend-normalized schema,raw_component_lot,checkPrinting,,app_state_field,App.tsx,normalized via RAW_LOT_KEYS in sync pipeline
+Frontend-normalized schema,raw_component_lot,checkSize,,app_state_field,App.tsx,normalized via RAW_LOT_KEYS in sync pipeline
+Frontend-normalized schema,raw_component_lot,checkCorrectItem,,app_state_field,App.tsx,normalized via RAW_LOT_KEYS in sync pipeline
+Frontend-normalized schema,raw_component_lot,checkCorrectQuantity,,app_state_field,App.tsx,normalized via RAW_LOT_KEYS in sync pipeline
+Frontend-normalized schema,raw_component_lot,history,,app_state_field,App.tsx,normalized via RAW_LOT_KEYS in sync pipeline
+Frontend-normalized schema,raw_component_lot,createdAt,created_at|created_on|event_time|event_timestamp,app_state_field,App.tsx,normalized via RAW_LOT_KEYS in sync pipeline
+Frontend-normalized schema,raw_component_lot,updatedAt,,app_state_field,App.tsx,normalized via RAW_LOT_KEYS in sync pipeline
+Frontend-normalized schema,raw_component_lot,createdBy,,app_state_field,App.tsx,normalized via RAW_LOT_KEYS in sync pipeline
+Frontend-normalized schema,raw_component_lot,updatedBy,,app_state_field,App.tsx,normalized via RAW_LOT_KEYS in sync pipeline
+Header conflict policy,inventory_ledger,batchNumber,batch_id,critical_rule,services/sheetsSchema.ts,"batch_id alias maps to batchNumber, not id"
+Batch write policy,batches_master,batch_id,,required_by_backend,Backend_AppsScript.gs + server.js,batches_master writes require non-empty batch_id and route/payload ID match on PUT
+HTTP transport,/api/sheets proxy,Content-Type,text/plain;charset=utf-8,integration_important,services/sheetsApi.ts + server.js,frontend sends text/plain JSON payload to avoid Apps Script preflight issues
+Server entity authorization,items_master,ENTITY_RULES,,runtime_access_control,server.js,entity is included in role-based view/edit authorization
+Server entity authorization,products_master,ENTITY_RULES,,runtime_access_control,server.js,entity is included in role-based view/edit authorization
+Server entity authorization,recipes,ENTITY_RULES,,runtime_access_control,server.js,entity is included in role-based view/edit authorization
+Server entity authorization,recipes_batch,ENTITY_RULES,,runtime_access_control,server.js,entity is included in role-based view/edit authorization
+Server entity authorization,items_category_master,ENTITY_RULES,,runtime_access_control,server.js,entity is included in role-based view/edit authorization
+Server entity authorization,inventory_ledger,ENTITY_RULES,,runtime_access_control,server.js,entity is included in role-based view/edit authorization
+Server entity authorization,raw_component_lot,ENTITY_RULES,,runtime_access_control,server.js,entity is included in role-based view/edit authorization
+Server entity authorization,batches_master,ENTITY_RULES,,runtime_access_control,server.js,entity is included in role-based view/edit authorization
+Server entity authorization,batch_events_ledger,ENTITY_RULES,,runtime_access_control,server.js,entity is included in role-based view/edit authorization
+Server entity authorization,batch_costing_ledger,ENTITY_RULES,,runtime_access_control,server.js,entity is included in role-based view/edit authorization
+Server entity authorization,batch_material_usage,ENTITY_RULES,,runtime_access_control,server.js,entity is included in role-based view/edit authorization
+Server entity authorization,bpr_snapshots,ENTITY_RULES,,runtime_access_control,server.js,entity is included in role-based view/edit authorization
+Server entity authorization,equipment_master,ENTITY_RULES,,runtime_access_control,server.js,entity is included in role-based view/edit authorization
+Server entity authorization,planning_reports,ENTITY_RULES,,runtime_access_control,server.js,entity is included in role-based view/edit authorization
+Server entity authorization,documents,ENTITY_RULES,,runtime_access_control,server.js,entity is included in role-based view/edit authorization
+Server entity authorization,system_audit_log,ENTITY_RULES,,runtime_access_control,server.js,entity is included in role-based view/edit authorization
